@@ -15,3 +15,21 @@ Wishes:
 5. non-sudo/non-root version with www-data user
 6. sudo version with www-data user and sudo rights
 7. root version with root user
+
+Proposal for the Tag-Structure for one Version 8.1.12:
+
+* endava/php:8.1.12
+* endava/php:8.1.12-alpine
+* endava/php:8.1.12-root-alpine
+* endava/php:8.1.12-sudo-alpine
+* endava/php:8.1.12-ubuntu
+* endava/php:8.1.12-root-ubuntu
+* endava/php:8.1.12-sudo-ubuntu
+
+Entrypoints:
+
+* php (*default*)
+* start-cron
+* unitd
+* php-fpm
+
