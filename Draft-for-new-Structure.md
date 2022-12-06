@@ -38,3 +38,8 @@ Entrypoint:
 * unitd
 * php-fpm
 
+
+Thoughts on realization of this topic:
+
+1. there is a basic image for nginx unit php based on ubuntu at https://github.com/nginx/unit/blob/master/pkg/docker/Dockerfile.php8.1 (but non for alpine)
+2. there is a nginx unit package at https://pkgs.alpinelinux.org/package/edge/community/x86/unit for alpine, but without language support
