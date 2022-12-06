@@ -8,13 +8,13 @@ Some simplifications (to decrease compatibility issues):
 
 Wishes:
 
-1. an alpine and debian based image
-3. the possibility to run php-fpm in combination with nginx (like we do so far)
-2. the possibility to run nunit https://docs.nunit.org/
-4. start-cron binary for docker-compose like setups for cronjobs
-5. non-sudo/non-root version with www-data user
-6. sudo version with www-data user and sudo rights
-7. root version with root user
+1. an alpine and debian based image ✅ 
+3. the possibility to run php-fpm in combination with nginx (like we do so far) ✅ 
+2. the possibility to run nunit https://docs.nunit.org/ ✅ 
+4. start-cron binary for docker-compose like setups for cronjobs ✅ 
+5. non-sudo/non-root version with www-data user ✅ 
+6. sudo version with www-data user and sudo rights ✅ 
+7. root version with root user ✅ 
 
 Proposal for the Tag-Structure for one Version 8.1.12:
 
