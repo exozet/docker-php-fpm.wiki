@@ -78,6 +78,7 @@ Approach #2 branch based)
 * branch for each minor version (e.g. release/8.1)
 * includes a Dockerfile
 
+# Thoughts
 
 Thoughts on realization of this topic:
 
