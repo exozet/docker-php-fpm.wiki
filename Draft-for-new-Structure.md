@@ -15,6 +15,7 @@ Wishes:
 5. non-sudo/non-root version with www-data user ✅ 
 6. sudo version with www-data user and sudo rights ✅ 
 7. root version with root user ✅ 
+8. use environment variables to configure php.ini values ✅
 
 Proposal for the Tag-Structure for one Version 8.1.12:
 
