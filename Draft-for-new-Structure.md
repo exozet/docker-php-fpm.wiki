@@ -16,7 +16,7 @@ Wishes:
 6. sudo version with www-data user and sudo rights ✅ 
 7. root version with root user ✅ 
 8. use environment variables to configure php.ini values ✅
-9. arm64/amd64 image
+9. arm64/amd64 image ✅
 
 Proposal for the Tag-Structure for one Version 8.1.12:
 
