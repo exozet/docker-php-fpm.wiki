@@ -29,7 +29,7 @@ Proposal for the Tag-Structure for one Version 8.1.12:
 
 Entrypoint:
 
-* php (*default*)
+* bash (*default*)
 * start-cron
 * unitd
 * php-fpm
