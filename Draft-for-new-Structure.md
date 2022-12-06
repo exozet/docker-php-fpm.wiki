@@ -18,8 +18,8 @@ Wishes:
 8.  use environment variables to configure php.ini values ✅
 9.  arm64/amd64 image ✅
 10. use dependabot or similar feature:
->  1. for automatic PR creation to upgrade to new minor versions
->  1. daily security scanning
+  * for automatic PR creation to upgrade to new minor versions
+  * daily security scanning
 
 Proposal for the Tag-Structure for one Version 8.1.12:
 
