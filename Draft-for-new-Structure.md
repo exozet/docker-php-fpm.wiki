@@ -1,12 +1,14 @@
 We want to create a new version of this at a new location (under endavas organization).
 
+# Simplifications
+
 Some simplifications (to decrease compatibility issues):
 
 1. only has to look good for 8.x upwards
 2. does not need to be without breaking changes compared to exozet/php-fpm docker image
 3. xdebug3 can be activated with XDEBUG_MODE, so no overriding xdebug.ini file necessary anymore
 
-Wishes:
+# Wishes
 
 1.  an alpine and debian based image ✅ 
 2.  the possibility to run php-fpm in combination with nginx (like we do so far) ✅ 
@@ -21,6 +23,8 @@ Wishes:
   * for automatic PR creation to upgrade to new minor versions
   * daily security scanning
 
+# Tag Structure
+
 Proposal for the Tag-Structure for one Version 8.1.12:
 
 * endava/php:8.1.12
@@ -31,12 +35,48 @@ Proposal for the Tag-Structure for one Version 8.1.12:
 * endava/php:8.1.12-root-ubuntu
 * endava/php:8.1.12-sudo-ubuntu
 
-Entrypoint:
+# Entrypoint
 
 * bash (*default*)
 * start-cron
 * unitd
 * php-fpm
+
+# Dockerfile Version
+
+We can use latest version in FROM to make it possible for dependabot to see if we are on latest:
+
+```
+FROM php:8.1.0-fpm-alpine AS base
+```
+
+# Dockerfile Template
+
+We could use a Dockerfile in like this way:
+
+```
+FROM php:8.1.0-fpm-alpine AS base
+
+# IF $SUDO == "true"
+RUN apk add --no-cache sudo
+RUN sed -i 's/\/home\/www-data:\/sbin\/nologin/\/home\/www-data:\/bin\/bash/' /etc/passwd
+RUN echo "www-data ALL = NOPASSWD: ALL" > /etc/sudoers.d/www-data'
+# ENDIF
+```
+
+and when we are building the Dockerfile as a whole we generate the Dockerfile-sudo, Dockerfile-root from this. And dependabot can use the Dockerfile itself to see updates.
+
+
+# Repo Structure
+
+Approach #1 folder based
+
+* a folder 8.1 with a Dockerfile
+
+Approach #2 branch based)
+
+* branch for each minor version (e.g. release/8.1)
+* includes a Dockerfile
 
 
 Thoughts on realization of this topic:
