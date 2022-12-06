@@ -26,7 +26,7 @@ Proposal for the Tag-Structure for one Version 8.1.12:
 * endava/php:8.1.12-root-ubuntu
 * endava/php:8.1.12-sudo-ubuntu
 
-Entrypoints:
+Entrypoint:
 
 * php (*default*)
 * start-cron
