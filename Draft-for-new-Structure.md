@@ -21,7 +21,7 @@ Some simplifications (to decrease compatibility issues):
 8.  use environment variables to configure php.ini values ✅
 9.  arm64/amd64 image ✅
 10. use dependabot or similar feature:
-  * for automatic PR creation to upgrade to new minor versions
+  * for automatic PR creation to upgrade to new minor versions (does work only for FROM images, not for apk packages)
   * daily security scanning
 
 # Tag Structure
