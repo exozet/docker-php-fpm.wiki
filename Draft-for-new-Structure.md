@@ -23,6 +23,11 @@ Some simplifications (to decrease compatibility issues):
 10. use dependabot or similar feature:
   * for automatic PR creation to upgrade to new minor versions (does work only for FROM images, not for apk packages)
   * daily security scanning
+11. the php ini ability to set via environment variable could be pulled and generated for every .ini configuration via (`-n` for ignoring .ini files!)
+
+```
+php -n -r 'foreach (ini_get_all(null, true) as $key => $value) echo "$key=$value[global_value];\n";'
+```
 
 # Tag Structure
 
