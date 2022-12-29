@@ -131,7 +131,7 @@ We figured 3 different ways to create a base for the image:
       * latest php82-pecl-grpc+php81-pecl-grpc+php8-pecl-grpc+php7-pecl-grpc (1.51.1-r0 in edge testing)
   * Disadvantages
       * different to the official debian / alpine image
-      * alpine repositories have old `patch` versions of x.y.PATCH available (only latest!)
+      * alpine repositories do not have old `patch` versions of x.y.PATCH available (only latest!)
 
 # scan images for sbom
 
