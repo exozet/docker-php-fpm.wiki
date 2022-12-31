@@ -148,7 +148,8 @@ Thoughts on realization of this topic:
 3. alpine version of nginx unit depends on https://github.com/docker-library/php/pull/1355 to have embed api also available in cli
 4. we could use abuild https://wiki.alpinelinux.org/wiki/Creating_an_Alpine_package and inspire by https://git.alpinelinux.org/aports/tree/community/unit/APKBUILD?id=0e1eed69c61637ff09c8d5756886dc4dac7f2fa6 for unit package and https://git.alpinelinux.org/aports/tree/community/php81/APKBUILD?id=0e1eed69c61637ff09c8d5756886dc4dac7f2fa6 for php81-embed
 5. https://github.com/docker/build-push-action can be used for multi build
-6. release schedule alpine https://alpinelinux.org/releases/
+6. release schedule alpine and end of life https://alpinelinux.org/releases/
+7. release schedule and end of life php https://www.php.net/supported-versions.php
 
 
 
