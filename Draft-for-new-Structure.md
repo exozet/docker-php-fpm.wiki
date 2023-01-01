@@ -85,6 +85,13 @@ Approach #2 branch based)
 * branch for each minor version (e.g. release/8.1)
 * includes a Dockerfile
 
+Proposal to go for #2 Branch Based:
+
+* we use the branch based approach
+* the Dockerfile can be significant different
+* we can make branches stale as soon as EOL of the php version is reached
+* main branch shall be used to document the availability in each of the branches and it's current state
+
 # Base for the Image
 
 We figured 3 different ways to create a base for the image:
