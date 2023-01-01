@@ -144,7 +144,7 @@ $ trivy image --format cyclonedx --output result.json endava/php:8.1.12
 * php-fpm says STOPSIGNAL SIGQUIT
  https://github.com/docker-library/php/blob/master/Dockerfile-linux.template#L489 + https://github.com/php/php-src/blob/17baa87faddc2550def3ae7314236826bc1b1398/sapi/fpm/php-fpm.8.in#L163
 * apache2 says STOPSIGNAL SIGWINCH https://github.com/docker-library/httpd/blob/master/2.4/Dockerfile#L234 + https://httpd.apache.org/docs/2.4/stopping.html#gracefulstop
-* nginx unit says STOPSIGNAL SIGTERM https://github.com/nginx/unit/blob/master/pkg/docker/Dockerfile.php8.1#L73
+* nginx unit says STOPSIGNAL SIGQUIT https://docs.nginx.com/nginx/admin-guide/basic-functionality/runtime-control/#controlling-nginx
 * nginx says STOPSIGNAL SIGQUIT https://github.com/nginxinc/docker-nginx/blob/master/Dockerfile-alpine-slim.template#L113
 
 
