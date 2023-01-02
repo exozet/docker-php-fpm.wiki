@@ -6,10 +6,16 @@ We want to create a new version of this at a new location (under endavas organiz
 - [x] create a process to generate release notes on tags https://github.com/exozet/draft-docker-php/blob/8.1.13/.github/workflows/release-notes.yml (example at https://github.com/exozet/draft-docker-php/releases/tag/8.1.13)
 - [x] create process to build arm64+amd64 for each image https://github.com/exozet/draft-docker-php/blob/8.1.13/.github/workflows/ci.yml
 - [x] build image entirely on alpine based packages https://github.com/exozet/draft-docker-php/blob/8.1.13/Dockerfile
+- [x] add tests for apache2 + unitd https://github.com/exozet/draft-docker-php/tree/8.1.13/tests
+- [ ] add test for php-fpm
 - [ ] do development of 8.1 in release/8.1 branch
 - [ ] create main branch with links to release branches
 - [ ] add main/README.md info about how to create a new release
 - [ ] move the ci variables from ci.yaml to Dockerfile (as they are pinned anyways)
+- [ ] add documentation for STOPSIGNAL for apache2/php-fpm/unitd to have "graceful" restarts (set default to SIGTERM!)
+- [ ] add start-cron helper
+- [ ] add documentation for running unitd/apache2/php-fpm
+- []
 
 # Simplifications
 
