@@ -15,13 +15,13 @@ We want to create a new version of this at a new location (under endavas organiz
 - [ ] create main branch with links to release branches
 - [ ] add main/README.md info about how to create a new release
 - [x] move the ci variables from ci.yaml to Dockerfile (as they are pinned anyways)
-- [ ] decide if we find a way to also move php version into the Dockerfile?
+- [ ] ❓ decide if we find a way to also move php version into the Dockerfile?
 - [ ] add documentation for STOPSIGNAL for apache2/php-fpm/unitd to have "graceful" restarts (set default to SIGTERM!)
 - [ ] add start-cron helper
 - [ ] add documentation for running unitd/apache2/php-fpm
 - [ ] add documentation for sudo or non-root execution
-- [ ] decide if we need an `-unitd` and `-apache2` suffix which includes the apache2 and unitd commands and the stopsignal set for graceful
-- [ ] decide how we do php:8.1 (so fallback to latest 8.1.13 or later) in build process
+- [ ] ❓ decide if we need an `-unitd` and `-apache2` suffix which includes the apache2 and unitd commands and the stopsignal set for graceful
+- [ ] ❓ decide how we do php:8.1 (so fallback to latest 8.1.13 or later) in build process
 
 # Simplifications
 
