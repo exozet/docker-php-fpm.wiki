@@ -8,7 +8,7 @@ We want to create a new version of this at a new location (under endavas organiz
 - [x] build image entirely on alpine based packages https://github.com/exozet/draft-docker-php/blob/8.1.13/Dockerfile
 - [x] add tests for apache2 + unitd https://github.com/exozet/draft-docker-php/tree/8.1.13/tests
 - [ ] add test for php-fpm
-- [ ] do development of 8.1 in release/8.1 branch
+- [x] do development of 8.1 in release/8.1 branch
 - [ ] create main branch with links to release branches
 - [ ] add main/README.md info about how to create a new release
 - [ ] move the ci variables from ci.yaml to Dockerfile (as they are pinned anyways)
