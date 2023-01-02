@@ -15,7 +15,8 @@ We want to create a new version of this at a new location (under endavas organiz
 - [ ] add documentation for STOPSIGNAL for apache2/php-fpm/unitd to have "graceful" restarts (set default to SIGTERM!)
 - [ ] add start-cron helper
 - [ ] add documentation for running unitd/apache2/php-fpm
-- []
+- [ ] add documentation for sudo or non-root execution
+- [ ] decide if we need an `-unitd` and `-apache2` suffix which includes the apache2 and unitd commands and the stopsignal set for graceful
 
 # Simplifications
 
@@ -66,9 +67,7 @@ Proposal for the Tag-Structure for one Version 8.1.12:
 * endava/php:8.1.12-alpine
 * endava/php:8.1.12-root-alpine
 * endava/php:8.1.12-sudo-alpine
-* endava/php:8.1.12-ubuntu
-* endava/php:8.1.12-root-ubuntu
-* endava/php:8.1.12-sudo-ubuntu
+
 
 # Entrypoint
 
