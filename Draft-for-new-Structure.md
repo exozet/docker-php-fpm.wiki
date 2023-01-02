@@ -1,5 +1,14 @@
 We want to create a new version of this at a new location (under endavas organization).
 
+# Todo List for the Draft
+
+- [x] create a new repo at https://github.com/exozet/draft-docker-php
+- [x] create a process to generate release notes on tags https://github.com/exozet/draft-docker-php/blob/8.1.13/.github/workflows/release-notes.yml (example at https://github.com/exozet/draft-docker-php/releases/tag/8.1.13)
+- [x] create process to build arm64+amd64 for each image https://github.com/exozet/draft-docker-php/blob/8.1.13/.github/workflows/ci.yml
+- [x] build image entirely on alpine based packages https://github.com/exozet/draft-docker-php/blob/8.1.13/Dockerfile
+- [ ] do development of 8.1 in release/8.1 branch
+- [ ] create main branch with links to release branches
+
 # Simplifications
 
 Some simplifications (to decrease compatibility issues):
