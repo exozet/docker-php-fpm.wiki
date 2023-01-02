@@ -28,6 +28,17 @@ Some simplifications (to decrease compatibility issues):
 ```
 php -n -r 'foreach (ini_get_all(null, true) as $key => $value) echo "$key=$value[global_value];\n";'
 ```
+12. autogenerate the extensions versions for the README.md (e.g. https://github.com/exozet/draft-docker-php/releases/tag/8.1.13)
+
+```php
+$extensionNames = get_loaded_extensions();
+sort($extensionNames);
+
+foreach ($extensionNames as $extensionName) {
+	$ext = new ReflectionExtension($extensionName);
+	echo " o $extensionName " . $ext->getVersion() . PHP_EOL;
+}
+```
 
 
 # Tag Structure
