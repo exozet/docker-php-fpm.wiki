@@ -7,6 +7,7 @@ We want to create a new version of this at a new location (under endavas organiz
 - [x] create process to build arm64+amd64 for each image https://github.com/exozet/draft-docker-php/blob/release/8.1/.github/workflows/ci.yml
 - [x] build image entirely on alpine based packages https://github.com/exozet/draft-docker-php/blob/release/8.1/Dockerfile
 - [x] add tests for apache2 + unitd https://github.com/exozet/draft-docker-php/tree/release/8.1/tests
+- [x] add php-fpm binary
 - [ ] add test for php-fpm
 - [x] upload quay.io https://quay.io/repository/exozet/draft-docker-php?tab=tags for public CVE scanning
 - [x] upload github security https://github.com/exozet/draft-docker-php/security/code-scanning?query=is%3Aopen+branch%3Arelease%2F8.1
