@@ -13,7 +13,7 @@ We want to create a new version of this at a new location (under endavas organiz
 - [x] upload github security https://github.com/exozet/draft-docker-php/security/code-scanning?query=is%3Aopen+branch%3Arelease%2F8.1
 - [x] make release/* protected branches
 - [x] do development of 8.1 in release/8.1 branch
-- [ ] create main branch with links to release branches
+- [x] create main branch with links to release branches https://github.com/exozet/draft-docker-php/tree/main
 - [ ] add main/README.md info about how to create a new release
 - [x] move the ci variables from ci.yaml to Dockerfile (as they are pinned anyways)
 - [ ] ❓ decide if we find a way to also move php version into the Dockerfile?
