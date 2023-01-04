@@ -24,7 +24,7 @@ We want to create a new version of this at a new location (under endavas organiz
 - [ ] ❓ decide if we need an `-unitd` and `-apache2` suffix which includes the apache2 and unitd commands and the stopsignal set for graceful
 - [ ] ❓ decide how we do php:8.1 (so fallback to latest 8.1.13 or later) in build process
 - [ ] validate phpinfo differences
-  - [ ] short_open_tag is now off, was on
+  - [x] short_open_tag is now off, was on -> as default is "On" and other images have it, too -> we made it configurable via `PHP_SHORT_OPEN_TAG` but turn it on
   - [x] fileinfo extension missing -> added
   - [x] ftp extension missing
   - [ ] MHASH support in hash extension missing
