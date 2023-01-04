@@ -29,6 +29,7 @@ We want to create a new version of this at a new location (under endavas organiz
   - [x] ftp extension missing
   - [x] MHASH support in hash extension missing -> we ignore this. mhash is deprecated and shall be replaced with hash https://www.php.net/manual/de/book.mhash.php 
   - [ ] iconv implementation is unknown
+  - [x] gd extension has now AVIF Support -> is ok!
   - [x] igbinary extension is now available -> is ok!
   - [x] memcached extension has now sasl support, igbinary support and json support enabled  -> is ok!
   - [ ] default memcached.serializer is now igbinary was php before
