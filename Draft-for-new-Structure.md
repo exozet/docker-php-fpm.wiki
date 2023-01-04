@@ -27,7 +27,7 @@ We want to create a new version of this at a new location (under endavas organiz
   - [x] short_open_tag is now off, was on -> as default is "On" and other images have it, too -> we made it configurable via `PHP_SHORT_OPEN_TAG` but turn it on
   - [x] fileinfo extension missing -> added
   - [x] ftp extension missing
-  - [ ] MHASH support in hash extension missing
+  - [x] MHASH support in hash extension missing -> we ignore this. mhash is deprecated and shall be replaced with hash https://www.php.net/manual/de/book.mhash.php 
   - [ ] iconv implementation is unknown
   - [x] igbinary extension is now available -> is ok!
   - [x] memcached extension has now sasl support, igbinary support and json support enabled  -> is ok!
