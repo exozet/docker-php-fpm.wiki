@@ -33,10 +33,12 @@ We want to create a new version of this at a new location (under endavas organiz
   - [x] igbinary extension is now available -> is ok!
   - [x] memcached extension has now sasl support, igbinary support and json support enabled  -> is ok!
   - [ ] default memcached.serializer is now igbinary was php before
+  - [ ] mysqli.default_socket changed from no value to /run/mysqld/mysqld.sock
   - [x] PDO drivers is mysql, lacks sqlite, mysql -> added
   - [x] pdo_pgsql extension missing -> added
   - [x] posix extension missing -> added
   - [x] protobuf extension is now available -> is ok!
+  - [ ] readline Readline library changed from 8.2 to EditLine wrapper
   - [ ] redis has now igbinary as serializer
   - [x] simplexml extension is missing -> added
   - [x] sodium extension is missing -> added
