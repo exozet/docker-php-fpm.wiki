@@ -26,7 +26,7 @@ We want to create a new version of this at a new location (under endavas organiz
 - [ ] validate phpinfo differences
   - [x] short_open_tag is now off, was on -> as default is "On" and other images have it, too -> we made it configurable via `PHP_SHORT_OPEN_TAG` but turn it on
   - [x] fileinfo extension missing -> added
-  - [x] ftp extension missing
+  - [x] ftp extension missing -> added
   - [x] MHASH support in hash extension missing -> we ignore this. mhash is deprecated and shall be replaced with hash https://www.php.net/manual/de/book.mhash.php 
   - [ ] iconv implementation is unknown
   - [x] gd extension has now AVIF Support -> is ok!
