@@ -23,6 +23,25 @@ We want to create a new version of this at a new location (under endavas organiz
 - [ ] add documentation for sudo or non-root execution
 - [ ] ❓ decide if we need an `-unitd` and `-apache2` suffix which includes the apache2 and unitd commands and the stopsignal set for graceful
 - [ ] ❓ decide how we do php:8.1 (so fallback to latest 8.1.13 or later) in build process
+- [ ] validate phpinfo differences
+  - [ ] short_open_tag is now off, was on
+  - [ ] fileinfo extension missing
+  - [ ] ftp extension missing
+  - [ ] MHASH support in hash extension missing
+  - [ ] iconv implementation is unknown
+  - [ ] igbinary extension is now available
+  - [ ] memcached extension has now sasl support, igbinary support and json support enabled
+  - [ ] default memcached.serializer is now igbinary was php before
+  - [ ] PDO drivers is mysql, lacks sqlite, mysql
+  - [ ] pdo_pgsql extension missing
+  - [ ] posix extension missing
+  - [ ] protobuf extension is now available
+  - [ ] redis has now igbinary as serializer
+  - [ ] simplexml extension is missing
+  - [ ] sodium extension is missing
+  - [ ] sqlite3 extension is missing
+  - [ ] tokenizer extension is missing
+  - [ ] xmlreader/xmlwriter extension is missing
 
 # Simplifications
 
