@@ -16,7 +16,7 @@ We want to create a new version of this at a new location (under endavas organiz
 - [x] create main branch with links to release branches https://github.com/exozet/draft-docker-php/tree/main
 - [ ] add main/README.md info about how to create a new release
 - [x] move the ci variables from ci.yaml to Dockerfile (as they are pinned anyways)
-- [ ] ❓ decide if we find a way to also move php version into the Dockerfile?
+- [x] move php version into the Dockerfile
 - [ ] add documentation for STOPSIGNAL for apache2/php-fpm/unitd to have "graceful" restarts (set default to SIGTERM!)
 - [x] add start-cron helper
 - [x] add test for start cron helper
