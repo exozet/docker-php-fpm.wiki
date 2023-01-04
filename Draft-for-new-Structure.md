@@ -25,23 +25,23 @@ We want to create a new version of this at a new location (under endavas organiz
 - [ ] ❓ decide how we do php:8.1 (so fallback to latest 8.1.13 or later) in build process
 - [ ] validate phpinfo differences
   - [ ] short_open_tag is now off, was on
-  - [ ] fileinfo extension missing
-  - [ ] ftp extension missing
+  - [x] fileinfo extension missing -> added
+  - [x] ftp extension missing
   - [ ] MHASH support in hash extension missing
   - [ ] iconv implementation is unknown
-  - [ ] igbinary extension is now available
-  - [ ] memcached extension has now sasl support, igbinary support and json support enabled
+  - [x] igbinary extension is now available -> is ok!
+  - [x] memcached extension has now sasl support, igbinary support and json support enabled  -> is ok!
   - [ ] default memcached.serializer is now igbinary was php before
-  - [ ] PDO drivers is mysql, lacks sqlite, mysql
-  - [ ] pdo_pgsql extension missing
-  - [ ] posix extension missing
-  - [ ] protobuf extension is now available
+  - [x] PDO drivers is mysql, lacks sqlite, mysql -> added
+  - [x] pdo_pgsql extension missing -> added
+  - [x] posix extension missing -> added
+  - [x] protobuf extension is now available -> is ok!
   - [ ] redis has now igbinary as serializer
-  - [ ] simplexml extension is missing
-  - [ ] sodium extension is missing
-  - [ ] sqlite3 extension is missing
-  - [ ] tokenizer extension is missing
-  - [ ] xmlreader/xmlwriter extension is missing
+  - [x] simplexml extension is missing -> added
+  - [x] sodium extension is missing -> added
+  - [x] sqlite3 extension is missing -> added
+  - [x] tokenizer extension is missing -> added
+  - [x] xmlreader/xmlwriter extension is missing -> added
 
 # Simplifications
 
