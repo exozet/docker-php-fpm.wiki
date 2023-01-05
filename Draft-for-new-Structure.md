@@ -17,7 +17,7 @@ We want to create a new version of this at a new location (under endavas organiz
 - [ ] add main/README.md info about how to create a new release
 - [x] move the ci variables from ci.yaml to Dockerfile (as they are pinned anyways)
 - [x] move php version into the Dockerfile
-- [ ] show php:version in github security https://github.com/exozet/draft-docker-php/security/code-scanning/4 
+- [x] show php:version in github security https://github.com/exozet/draft-docker-php/security/code-scanning/16
 - [ ] add documentation for STOPSIGNAL for apache2/php-fpm/unitd to have "graceful" restarts (set default to SIGTERM!)
 - [x] add start-cron helper
 - [x] add test for start cron helper
