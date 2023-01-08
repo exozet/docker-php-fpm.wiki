@@ -10,6 +10,10 @@ We want to create a new version of this at a new location (under endavas organiz
 - [x] add php-fpm binary
 - [x] add test for php-fpm
 - [x] upload quay.io https://quay.io/repository/exozet/draft-docker-php?tab=tags for public CVE scanning
+   https://quay.io/repository/exozet/draft-docker-php/manifest/sha256:02be98bcefc37ddcc3a9bedc22f02fad75a3337b724e66a078aa08005df4ffc5?tab=vulnerabilities&fixable=true
+  
+<img width="969" alt="Bildschirmfoto 2023-01-08 um 14 56 55" src="https://user-images.githubusercontent.com/35926/211200109-eb2b5aa1-ae3d-44dd-a131-cfdcc61f6ef0.png">
+
 - [x] upload github security https://github.com/exozet/draft-docker-php/security/code-scanning?query=is%3Aopen+branch%3Arelease%2F8.1
 - [x] make release/* protected branches
 - [x] do development of 8.1 in release/8.1 branch
