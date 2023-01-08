@@ -19,6 +19,7 @@ We want to create a new version of this at a new location (under endavas organiz
 - [x] move php version into the Dockerfile
 - [x] show php:version in github security https://github.com/exozet/draft-docker-php/security/code-scanning/16
 - [ ] add documentation for STOPSIGNAL for apache2/php-fpm/unitd to have "graceful" restarts (set default to SIGTERM!)
+- [x] add cron for security scan each day at 12:00
 - [x] add start-cron helper
 - [x] add test for start cron helper
 - [ ] add documentation for running unitd/apache2/php-fpm
