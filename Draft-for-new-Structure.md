@@ -26,11 +26,13 @@ We want to create a new version of this at a new location (under endavas organiz
 - [x] ❓ add cron for security scan each day at 12:00 -> added but need to test https://github.com/exozet/draft-docker-php/blob/main/.github/workflows/security-scan.yml
 - [x] add start-cron helper
 - [x] add test for start cron helper
-- [ ] add documentation for running unitd/apache2/php-fpm
-- [ ] add documentation for sudo or non-root execution
-- [ ] ❓ decide if we need an `-unitd` and `-apache2` suffix which includes the apache2 and unitd commands and the stopsignal set for graceful
+- [x] add documentation for running unitd/apache2
+- [ ] add documentation for running fpm
+- [ ] add documentation for sudo or root execution
+- [x] ❓ decide if we need an `-unitd` and `-apache2` suffix which includes the apache2 and unitd commands and the stopsignal set for graceful
 - [ ] ❓ decide how we do php:8.1 (so fallback to latest 8.1.13 or later) in build process
-- [ ] make custom build process for php8.2 also working for arm
+- [x] make custom build process for php8.2 also working for arm
+- [ ] make it possible to run unit/apache2/fpm as non-root
 - [ ] validate phpinfo differences
   - [x] short_open_tag is now off, was on -> as default is "On" and other images have it, too -> we made it configurable via `PHP_SHORT_OPEN_TAG` but turn it on
   - [x] fileinfo extension missing -> added
