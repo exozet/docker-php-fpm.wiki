@@ -2,6 +2,9 @@ We want to create a new version of this at a new location (under endavas organiz
 
 # Todo List for the Draft
 
+- [x] add LICENSE/CONTRIBUTING.md to each branch
+- [x] add CODE_OF_CONDUCT.md to each branch
+- [x] add FIXME also for php8.2 Dockerfile where we workaround limitiations of the current alpine:edge release for php8.2
 - [x] create a new repo at https://github.com/exozet/draft-docker-php
 - [x] create a process to generate release notes on tags https://github.com/exozet/draft-docker-php/blob/release/8.1/.github/workflows/release-notes.yml (example at https://github.com/exozet/draft-docker-php/releases/tag/8.1.13)
 - [x] create process to build arm64+amd64 for each image https://github.com/exozet/draft-docker-php/blob/release/8.1/.github/workflows/ci.yml
