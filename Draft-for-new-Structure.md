@@ -105,14 +105,14 @@ foreach ($extensionNames as $extensionName) {
 Proposal for the Tag-Structure for one Version 8.1.12:
 
 * endava/php:8.1.12
-* endava/php:8.1.12-alpine
-* endava/php:8.1.12-root-alpine
-* endava/php:8.1.12-sudo-alpine
+* endava/php:8.1.12-unit
+* endava/php:8.1.12-apache2
+* endava/php:8.1.12-fpm
 
 
 # Entrypoint
 
-* bash (*default*)
+* php (*default*)
 * start-cron
 * unitd (for nginx unit)
 * httpd (for apache2)
