@@ -1,6 +1,8 @@
 We want to create a new version of this at a new location (under endavas organization).
 
-# Todo List for the Draft
+**Update 2023/03/03: We made it. The new version is live and active at https://github.com/Endava/docker-php and https://hub.docker.com/r/endava/php**
+
+# Finished! Todo List for the Draft
 
 - [x] add LICENSE/CONTRIBUTING.md to each branch
 - [x] add CODE_OF_CONDUCT.md to each branch
