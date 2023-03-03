@@ -62,12 +62,13 @@ We want to create a new version of this at a new location (under endavas organiz
 - [ ] remove "POC" text from README.md
 - [ ] remove POC description from github project description
 - [x] setup endava/php docker repository
-- [ ] use endava/php as target for ci/cd process
+- [x] use endava/php as target for ci/cd process
    - [x] main https://github.com/exozet/draft-docker-php/commit/1a2b93fbd39463383459ea0fac690346e5732ea1
    - [x] php 8.0 https://github.com/exozet/draft-docker-php/commit/b8ff459b10bceed01c5b7ac3251d0d42caa0cd1c
    - [x] php 8.1 https://github.com/exozet/draft-docker-php/commit/8875f7735ab3078b297ed1cc77e76271aadaa755
    - [x] php 8.2 https://github.com/exozet/draft-docker-php/commit/e7adfaf2310fa1582e9e1a8947e1366194f27fd9
 - [ ] migrate existing php versions to endava/php on docker hub and quay.io
+- [ ] add a useful description to the docker hub at https://hub.docker.com/r/endava/php
 - [ ] move project to endava/php on github
 
 # Simplifications
